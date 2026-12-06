@@ -7,9 +7,9 @@
         "Action",
         "3D"
       ],
-      "url": "games/copturbo/index.html",
+      "url": "https://remsdevstudio.github.io/copturbo/",
       "color": "#ff5722",
-      "image": "https://remsdevstudio.github.io/copturbo/"
+      "image": "assets/games/copturbo.png"
     }
   ]
 }
@@ -24,7 +24,7 @@
       ],
       "url": "https://remsdevstudio.github.io/warmtide/",
       "color": "#ff5722",
-      "image": "assets/games/warmtide.png"
+      "image": "assets/warmtide.png"
     }
   ]
 }
