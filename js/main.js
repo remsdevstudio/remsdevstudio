@@ -1,4 +1,4 @@
-// Menu mobile + année du footer
+// Mobile menu + footer year
 (function () {
   const btn = document.querySelector('.menu-btn');
   const nav = document.querySelector('.nav');

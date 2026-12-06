@@ -1,5 +1,5 @@
-// Les jeux sont décrits dans assets/games.json (copie de secours : assets/games-fallback.js)
-// url : chemin vers le jeu ("" = bouton « Soon »)  |  color : couleur de la jaquette
+// Games are described in assets/games.json (backup copy: assets/games-fallback.js)
+// url: path to the game ("" = "Soon" button)  |  color: cover background color
 const grid = document.getElementById('games-grid');
 
 function render(games) {
@@ -63,6 +63,6 @@ fetch('assets/games.json')
   .catch(() => {
     const n = document.createElement('p');
     n.className = 'notice';
-    n.textContent = 'Impossible de charger la liste des jeux.';
+    n.textContent = 'Unable to load the games list.';
     grid.appendChild(n);
   });
